@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-hatimot.hatimot",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/b0534142785-netizen/n8n-nodes-hatimot#readme" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/b0534142785-netizen/n8n-nodes-hatimot#readme" }
+		]
+	}
+}
