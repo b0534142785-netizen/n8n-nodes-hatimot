@@ -585,6 +585,9 @@ function cleanSigner(s: IDataObject): IDataObject {
 	if (String(s.phone ?? '').trim()) signer.phone = String(s.phone).trim();
 	if (String(s.email ?? '').trim()) signer.email = String(s.email).trim();
 	signer.otp = s.otp === true;
+	const question = String(s.verifyQuestion ?? '').trim();
+	const answer = String(s.verifyAnswer ?? '').trim();
+	if (question || answer) signer.verify = { question, answer };
 	return signer;
 }
 
