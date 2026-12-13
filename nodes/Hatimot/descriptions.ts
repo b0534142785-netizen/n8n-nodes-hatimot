@@ -274,6 +274,7 @@ export const sendOptions = (show: Show): INodeProperties => ({
 			type: 'string',
 			typeOptions: { rows: 3 },
 			default: '',
+			description: 'חובה. זה מה שהחותם רואה במייל ובוואטסאפ, יחד עם שם השולח והקישור לחתימה. שם הקובץ לא נשלח לחותם.',
 		},
 		{
 			displayName: 'תוקף בימים',

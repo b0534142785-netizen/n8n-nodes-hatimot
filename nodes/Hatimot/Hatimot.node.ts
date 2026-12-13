@@ -641,6 +641,10 @@ function applySendOptions(
 	for (const key of ['message', 'webhookUrl', 'externalId']) {
 		if (String(options[key] ?? '').trim()) body[key] = String(options[key]).trim();
 	}
+	// אתר החתימות דורש הודעה לחותמים
+	if (!body.message) {
+		throw new NodeOperationError(this.getNode(), 'צריך לכתוב הודעה לחותמים (באפשרויות: הודעה לחותמים)', { itemIndex: i });
+	}
 	for (const key of ['expiresInDays', 'reminderEveryDays']) {
 		if (options[key] !== undefined && options[key] !== '') body[key] = Number(options[key]);
 	}
